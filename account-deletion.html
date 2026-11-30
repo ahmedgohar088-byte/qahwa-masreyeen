@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حذف الحساب والبيانات — قهوة المصريين | Account Deletion — Qahwat Al-Masriyeen</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #140b06;
+      --card: #22130b;
+      --border: #4d2e18;
+      --amber: #f5b841;
+      --danger: #fca5a5;
+      --text: #f7ecdc;
+      --muted: #cbbfa9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+      background: radial-gradient(circle at top, #2c170b 0%, var(--bg) 70%);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    h1 { margin: 0 0 6px; color: var(--amber); font-size: 1.5rem; }
+    h2 { margin: 18px 0 8px; color: var(--amber); font-size: 1.08rem; }
+    p, li { color: var(--muted); font-size: 0.95rem; }
+    ol, ul { padding-inline-start: 22px; }
+    .warn { color: var(--danger); font-weight: 700; }
+    .en { direction: ltr; text-align: left; }
+    a { color: var(--amber); }
+  </style>
+</head>
+<body>
+  <main>
+    <section lang="ar" dir="rtl">
+      <h1>حذف الحساب والبيانات — قهوة المصريين</h1>
+      <p>يمكن للاعبين في تطبيق «قهوة المصريين» (<code>com.qahwa.masreyeen</code>) حذف حسابهم وجميع بياناتهم السحابية نهائيًا في أي وقت.</p>
+
+      <h2>الطريقة الأولى: الحذف الفوري من داخل التطبيق</h2>
+      <ol>
+        <li>افتح اللعبة وسجّل الدخول بحساب Google المراد حذفه.</li>
+        <li>انتقل إلى تبويب <strong>الإعدادات</strong> من الشريط العلوي.</li>
+        <li>اضغط على زر <strong>«حذف حسابي»</strong> وأكّد إعادة التحقق بحساب Google.</li>
+        <li>يُحذف مستندك العام ومستندك الخاص في Cloud Firestore مع حساب Firebase Auth الخاص بالتطبيق فورًا ونهائيًا.</li>
+      </ol>
+
+      <h2>الطريقة الثانية: طلب الحذف عبر البريد الإلكتروني</h2>
+      <p>إذا لم تعد تملك وصولاً للتطبيق، راسلنا عبر البريد: <a href="mailto:ahmedgohar088@gmail.com">ahmedgohar088@gmail.com</a> من نفس عنوان Google المرتبط بالحساب مع ذكر اسم اللاعب داخل اللعبة، وسيتم تنفيذ الحذف خلال 7 أيام عمل.</p>
+
+      <h2>البيانات التي يتم حذفها</h2>
+      <ul>
+        <li>معرّف الحساب في Firebase Authentication الخاص باللعبة.</li>
+        <li>ملف اللاعب العام في لوحة الشرف (الاسم، الصورة المختارة، العلم، العملات، الإحصائيات، الألقاب، والأشكال المملوكة).</li>
+        <li>السجل الخاص للحساب (سجل الهدايا اليومية، الأكواد المستخدمة، والعدادات اليومية).</li>
+      </ul>
+      <p class="warn">تنبيه: عملية الحذف نهائية ولا يمكن التراجع عنها أو استعادة العملات والمقتنيات بعدها.</p>
+      <p><a href="./privacy-policy.html">← العودة إلى سياسة الخصوصية</a></p>
+    </section>
+
+    <section class="en" lang="en" dir="ltr">
+      <h1>Account &amp; Data Deletion — Qahwat Al-Masriyeen</h1>
+      <p>Players in <strong>Qahwat Al-Masriyeen</strong> (<code>com.qahwa.masreyeen</code>) can permanently delete their account and cloud game data at any time.</p>
+
+      <h2>Option 1: Instant In-App Deletion</h2>
+      <ol>
+        <li>Open the app and sign in with the Google account you wish to delete.</li>
+        <li>Open <strong>Settings</strong> from the top navigation bar.</li>
+        <li>Tap <strong>Delete My Account</strong> and complete Google re-authentication.</li>
+        <li>Your public leaderboard profile, private progression document in Cloud Firestore, and Firebase Auth user record are deleted immediately.</li>
+      </ol>
+
+      <h2>Option 2: Request Deletion by Email</h2>
+      <p>If you cannot access the app, email <a href="mailto:ahmedgohar088@gmail.com">ahmedgohar088@gmail.com</a> from the Google account linked to your profile and include your in-game nickname. We will process deletion within 7 business days.</p>
+
+      <h2>Data Deleted</h2>
+      <ul>
+        <li>App-scoped Firebase Authentication account record.</li>
+        <li>Public Firestore player profile (nickname, avatar/photo URL, flag, coins, stats, titles, owned cosmetics).</li>
+        <li>Private Firestore progression record (daily streak history, redeemed gift hashes, daily match/ad counters).</li>
+      </ul>
+      <p class="warn">Warning: Account deletion is permanent and cannot be undone.</p>
+      <p><a href="./privacy-policy.html">← Back to Privacy Policy</a></p>
+    </section>
+  </main>
+</body>
+</html>

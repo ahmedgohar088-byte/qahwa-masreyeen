@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "قهوة المصريين",
+  "short_name": "قهوة المصريين",
+  "description": "لعبة القهوة المصرية المتكاملة: باصرة، طرنيب مصري، دومينو بأنواعها، وشطرنج في أجواء قهوة المصريين الأصيلة.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#120904",
+  "theme_color": "#f5b841",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "assets/logo_.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo_.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
