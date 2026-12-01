@@ -4063,6 +4063,35 @@
       else if (screenName === 'settings') renderSettings();
     }
 
+    /* ===== System back button handling ===== */
+    (function () {
+      let armed = false;
+      const baseNav = navigate;
+      function arm() { if (!armed) { try { history.pushState({ qm: 1 }, ''); armed = true; } catch (e) {} } }
+      navigate = function (name) {
+        baseNav(name);
+        if (name !== 'hub' && name !== 'boot-loading' && name !== 'onboarding') arm();
+      };
+      window.addEventListener('popstate', function () {
+        armed = false;
+        const bd = document.getElementById('modal-backdrop');
+        if (bd && bd.classList.contains('open')) {
+          if (!(typeof activeSession !== 'undefined' && activeSession && activeSession.lockModal)) closeModal();
+          arm(); return;
+        }
+        if (currentScreen === 'game') {
+          const b = document.getElementById('btn-game-exit');
+          if (b) b.click();
+          if (currentScreen === 'game') arm();
+          return;
+        }
+        if (currentScreen === 'hub' || currentScreen === 'boot-loading' || currentScreen === 'onboarding') {
+          history.back(); return;
+        }
+        baseNav('hub');
+      });
+    })();
+
     function applyThemeAndLanguage() {
       const lang = state.lang || 'ar';
       document.documentElement.lang = lang;
@@ -11622,3 +11651,4 @@
   </script>
 </body>
 </html>
+
